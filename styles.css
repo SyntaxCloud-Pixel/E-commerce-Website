@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.upheader{
+    height: 30px;
+    background-color: black;
+    color: white;
+    display: flex;
+}
+.up1{
+    width: 70%;
+    display: flex;
+    justify-content: end;
+    padding-left: 400px;
+    justify-content: center;
+    align-items: center;
+}
+.up2{
+    padding-left: 250px;
+    padding-top: 7px;
+    padding-right: 10px;
+}
+.lowheader{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+.navbar{ 
+    height: 80%;
+    width: 90%;
+    gap: 40px;
+    display: flex;
+}
+.searchbar{
+    width: 40%;
+    height: 40px;
+    background-color: #F0F0F0;
+    margin-top: 15px;
+    border-radius: 20px;
+    display: flex;
+}
+.searchinp{
+    border: none;
+    background-color:#F0F0F0;
+    font-size: 15px;
+    padding-left: 10px;
+    width: 300px;
+}
+.content{
+    display: flex;
+    height: 600px;
+    background-color: #F2F0F1;
+}
+.contentA{
+    display: flex;
+    height: 100%;
+    width: 50%;
+    flex-direction: column;
+}
+.contentB{
+    display: flex;
+    height: 100%;
+    width: 50%;
+}
+.person{
+    height: 100%;
+    width: 90%;
+    overflow: hidden;
+    margin-top: 0px;
+    margin-left: 40px;
+}
+.Shopbut{
+    height: 40px;
+    width: 200px;
+    padding-top: 10px;
+    padding-left: 60px;
+    margin-left: 80px;
+    border-radius: 20px;
+    color: white;
+    margin-top: 20px;
+    background-color: black;
+}
+.footer{
+    height: 120px;
+    border: 1px solid black;
+    background-color: black;
+    display: flex;
+    gap: 50px;
+}
+.container2{
+    height: 800px;
+}
+.newarrivals{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 150px;
+}
+.products{
+    height: 444px;
+    width: 100%;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.cloth{
+    height: 100%;
+    width: 296px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 70px;
+}
+.viewall{
+    display: flex;
+    justify-content: center;
+    height: 52px;
+    width: 218px;
+    margin-left: 550px;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+.container3{
+    height: 1000px;
+    display: flex;
+    justify-content: center;
+}
+.grid{
+    display: flex;
+    flex-direction: column;
+    background-color: #F0F0F0;
+    border-radius: 40px;
+    height: 966px;
+    width: 1239px;
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+}
+.browse{
+    display: flex;
+    height: 180px;
+}
+.layout{
+    height: 686px;
+    width: 1140px;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+}
+.uplayout{
+    display: flex;
+    height: 50%;
+    width: 1140px;
+    gap: 30px;
+}
+.lowlayout{
+    display: flex;
+    height: 50%;
+    width: 100%;
+    gap: 30px;
+}
+.casual{
+    width: 407px;
+    height: 289px;
+    border-radius: 20px;
+    padding-right: 90px;
+}
+.formal{
+    width: 684px;
+    height: 289px;
+    border-radius: 20px;
+  
+}
+.party{
+    width: 684px;
+    height: 289px;
+    border-radius: 20px;
+}
+.gym{
+    width:  422px;
+    height: 289px;
+    border-radius: 20px;
+    padding-right: 90px;
+}
+.customer{
+    height: 100px;
+    display: flex;
+}
+.reviews{
+    display: flex;
+    height: 240px;
+    margin-top: 50px;
+    justify-content: space-evenly;
+}
+.review{
+    height: 240px;
+    width: 400px;
+    border: 1px solid grey;
+    border-radius: 20px;
+}
+.end{
+    height: 500px;
+    background-color: #F0F0F0;
+    margin-top: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.final{
+    display: flex;
+    gap: 600px;
+}
